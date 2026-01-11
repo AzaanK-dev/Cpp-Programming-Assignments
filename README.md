@@ -5,10 +5,10 @@ This respository contains several C++ programs, each performing a specific compu
 ---
 
 ### **1. Chocolate Distribution Simulator**
-- Inputs number of children and chocolates.  
-- Distributes chocolates evenly among children.  
-- If chocolates remain, extra units are given one-by-one to the first few children.  
-- Prints final chocolates received by each child.
+- Input the no. of packets, no. of chocolates per packet & no. of students.
+- Distribute exactly one packet to each student.
+- Choose packets such that the difference between the maximum and minimum chocolates is minimized.
+- Display the minimum possible difference.
 
 ---
 
